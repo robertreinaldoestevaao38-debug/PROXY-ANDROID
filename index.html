@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PROXY ANDROID</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:radial-gradient(circle at top left,#4a0000 0%,#170000 30%,#090909 60%,#000 100%);
+overflow:hidden;
+}
+
+body::before{
+content:"";
+position:absolute;
+width:450px;
+height:450px;
+background:#ff000030;
+filter:blur(120px);
+top:-120px;
+left:-100px;
+}
+
+body::after{
+content:"";
+position:absolute;
+width:350px;
+height:350px;
+background:#ff2d2d20;
+filter:blur(120px);
+right:-100px;
+bottom:-100px;
+}
+
+.container{
+width:380px;
+max-width:92%;
+text-align:center;
+position:relative;
+z-index:2;
+}
+
+.status{
+display:inline-block;
+padding:12px 25px;
+border-radius:40px;
+background:#2b0909;
+color:#ff6b6b;
+font-size:13px;
+letter-spacing:3px;
+border:1px solid #ff3d3d40;
+margin-bottom:25px;
+}
+
+h1{
+font-size:48px;
+font-weight:900;
+color:#fff;
+margin-bottom:35px;
+}
+
+.card{
+background:#111;
+border-radius:35px;
+padding:30px;
+border:1px solid #222;
+box-shadow:0 0 40px rgba(255,0,0,.15);
+}
+
+label{
+display:block;
+text-align:left;
+font-size:13px;
+color:#999;
+letter-spacing:2px;
+margin-bottom:15px;
+}
+
+input{
+width:100%;
+padding:20px;
+border:none;
+outline:none;
+border-radius:18px;
+background:#1b1b1b;
+color:#fff;
+font-size:20px;
+text-align:center;
+letter-spacing:5px;
+margin-bottom:25px;
+}
+
+button{
+width:100%;
+padding:20px;
+border:none;
+border-radius:18px;
+background:linear-gradient(90deg,#ff3434,#b00000);
+color:#fff;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+box-shadow:0 0 25px rgba(255,0,0,.45);
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.03);
+}
+
+.footer{
+margin-top:40px;
+font-size:12px;
+letter-spacing:3px;
+color:#666;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="status">
+SYSTEM V3.0 ONLINE
+</div>
+
+<h1>PROXY ANDROID</h1>
+
+<div class="card">
+
+<label>CHAVE DE ACESSO</label>
+
+<input type="text" placeholder="XXXX-XXXX-XXXX-XXXX">
+
+<button>
+VALIDAR LICENÇA
+</button>
+
+</div>
+
+<div class="footer">
+© 2026 PROXY ANDROID • ENCRYPTED ACCESS
+</div>
+
+</div>
+
+</body>
+</html>
